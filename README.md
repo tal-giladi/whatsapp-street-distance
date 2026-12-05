@@ -18,14 +18,14 @@ A free Chrome extension for EMTs, paramedics and first-responder volunteers who 
 
 Many volunteer and community emergency services dispatch calls in a WhatsApp group:
 
-> **הר סיני פינת עוזיאל, ק.2 — חשש לנפילה**
+> **שדרות ירושלים 7, ק.2 — חשש לנפילה**
 
 Today you copy the address, open Waze or Google Maps, paste it, wait, and only then know whether you're the closest responder. Those seconds count.
 
 **Street Distance does that for you.** It watches the dispatch chat in WhatsApp Web, and as soon as a call arrives it pops up:
 
 ```
-📍 הר סיני פינת עוזיאל — בני ברק
+📍 שדרות ירושלים 7
    4 min by motorcycle, 1.6 km
 ```
 
