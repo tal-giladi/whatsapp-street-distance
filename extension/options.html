@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Street Distance — Settings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+<main>
+  <h1>📍 Street Distance</h1>
+  <p class="lead">When a new message arrives in the WhatsApp chats you pick, you get a pop-up with how far the address is from you.
+    Everything stays in this browser.</p>
+
+  <section>
+    <h2>1. Chats to watch</h2>
+    <label for="chats">Chat or group names, one per line, exactly as they appear in WhatsApp</label>
+    <textarea id="chats" rows="3" dir="auto" placeholder="מבצעי בני ברק"></textarea>
+  </section>
+
+  <section>
+    <h2>2. Where are you?</h2>
+    <label><input type="radio" name="homeMode" value="address"> A fixed address (home, station)</label>
+    <div class="row">
+      <input id="homeAddress" dir="auto" placeholder="e.g. Herzl 1, Tel Aviv">
+      <button id="findHome" type="button">Find</button>
+    </div>
+    <div id="homeLabel" class="hint"></div>
+    <label><input type="radio" name="homeMode" value="current"> My current location each time (uses this computer's location; the fixed address is the backup)</label>
+
+    <label for="city">City most addresses are in (optional, makes results faster and more accurate)</label>
+    <input id="city" dir="auto" placeholder="e.g. בני ברק">
+
+    <label for="travelMode">How you get there</label>
+    <select id="travelMode">
+      <option value="pedestrian">Walking</option>
+      <option value="bicycle">Bicycle</option>
+      <option value="motorcycle">Motorcycle / ambucycle</option>
+      <option value="auto">Car</option>
+    </select>
+  </section>
+
+  <section>
+    <h2>3. Reading the address (optional AI)</h2>
+    <p class="hint">Free by default: built-in text rules find street names. For better accuracy with messy messages,
+      use your own AI key. You pay the provider directly; it costs very little.</p>
+    <label><input type="radio" name="provider" value="none"> Free text rules (no key)</label>
+    <label><input type="radio" name="provider" value="anthropic"> Claude (Anthropic)</label>
+    <div class="sub" data-for="anthropic">
+      <input id="anthropicKey" type="password" placeholder="sk-ant-..." autocomplete="off">
+      <input id="anthropicModel" placeholder="claude-haiku-5-5">
+      <div class="hint">Get a key at console.anthropic.com</div>
+    </div>
+    <label><input type="radio" name="provider" value="openai"> OpenAI</label>
+    <div class="sub" data-for="openai">
+      <input id="openaiKey" type="password" placeholder="sk-..." autocomplete="off">
+      <input id="openaiModel" placeholder="gpt-5-mini">
+      <div class="hint">Get a key at platform.openai.com</div>
+    </div>
+  </section>
+
+  <div class="actions">
+    <button id="save" class="primary" type="button">Save</button>
+    <button id="test" type="button">Test with a sample message</button>
+    <span id="msg"></span>
+  </div>
+
+  <p class="hint foot">Free and open source. Not affiliated with WhatsApp, Meta, or any emergency service.
+    Times are estimates from OpenStreetMap and do not include traffic.</p>
+</main>
+<script type="module" src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# never commit keys or local config
+.env
+.env.*
+*.key
+*.pem
+config.json
+secrets*
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
+*.crx
